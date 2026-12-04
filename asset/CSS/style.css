@@ -40,6 +40,7 @@
   font-optical-sizing: auto;
   font-weight: 900;
   font-style: normal;
+  color: var(--white);
 }
 
 .inter {
@@ -100,7 +101,7 @@ body {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(0px);
     -webkit-backdrop-filter: blur(0px);
-    border: 1px solid rgba(255, 255, 255, 0.02); 
+    border: 1px solid rgba(255, 255, 255, 0.02);
 }
 .menu_bar{
     display: flex;
@@ -114,7 +115,7 @@ body {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(0px);
     -webkit-backdrop-filter: blur(0px);
-    border: 1px solid rgba(255, 255, 255, 0.02); 
+    border: 1px solid rgba(255, 255, 255, 0.02);
 
 }
 .btn_menu{
@@ -144,7 +145,7 @@ body {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(0px);
     -webkit-backdrop-filter: blur(0px);
-    border: 1px solid rgba(255, 255, 255, 0.02); 
+    border: 1px solid rgba(255, 255, 255, 0.02);
 }
 .icon_header{
     font-size: 22px;
@@ -161,7 +162,7 @@ body {
 
 .footer{
     width: 90%;
-    height: 9rem;
+    height: 17rem;
     margin-top: 3rem;
     display: flex;
     flex-wrap: wrap;
@@ -173,17 +174,37 @@ body {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(0px);
     -webkit-backdrop-filter: blur(0px);
-    border: 1px solid rgba(255, 255, 255, 0.02); 
+    border: 1px solid rgba(255, 255, 255, 0.02);
 }
+
+.footer-container{
+    height: 100%;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
 .footer-top{
     width: 80%;
     height: 4rem;
     display: flex;
     align-items: center;
-    justify-content: space-around;
+    justify-content: center;
+    gap: 6rem;
    
 
 }
+
+.footer-bottom{
+    width: 80%;
+    height: 4rem;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
 .btn_footer{
     height: 60%;
     aspect-ratio: 1;
@@ -198,12 +219,61 @@ body {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(0px);
     -webkit-backdrop-filter: blur(0px);
-    border: 1px solid rgba(255, 255, 255, 0.02); 
+    border: 1px solid rgba(255, 255, 255, 0.02);
 }
 .logo_footer{
     width: 12rem;
 
 }
+
+.footer-bottom-left{
+    width: 22rem;
+    height: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+
+}
+
+.icon-dl{
+    height: 2rem;
+}
+.footer-bottom-right{
+    width: 22rem;
+    height: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+
+}
+.mode-paiement{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+
+}
+
+.icone-paiement{
+    height: 2rem;
+}
+
 .rights{
 
     color: var(--white);
