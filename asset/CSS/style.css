@@ -1,15 +1,58 @@
-body {
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Quicksand:wght@300..700&family=Space+Grotesk:wght@300..700&display=swap');
 
-    /* background: radial-gradient(ellipse at top left, #6467e6 4%, black 45%, transparent),
-        radial-gradient(ellipse at bottom right, #9f0c0c 49%, black, transparent); */
+:root {
+	--orange: #FF7A1A;
+	--white: #faf6f0;
+	--bleu: #142658;
+    --gris: #909090;
+}
 
-    min-height: 100vh;
-    background: black;
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
+*{
     margin: 0;
     padding: 0;
+}
+
+.fredoka{
+  font-family: "Fredoka", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 120;
+}
+
+.quicksand{
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.space-grotesk {
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.geist {
+  font-family: "Geist Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  color: var(--white);
+}
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+body {
+    min-height: 100vh;
+    background: black;
     font-family: 'Arial', sans-serif;
     color: aliceblue;
 }
@@ -37,20 +80,407 @@ body {
     transform: translate(30%, 30%);
 }
 
-
-
-.header {
-    height: 100px;
+.square1 {
+    height: 90vh;
     width: 100%;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
+}
+
+.header-bg{
+    width: 100%;
+    height: 10rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.header{
+    height: 7rem; 
+    width: 90%;
+    display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0 40px;
     box-sizing: border-box;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
+    margin-top:1rem;
+    margin-bottom: 10px;
+    padding: 10px,25px,10px,25px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+}
 
+.header__logo {
+  margin-right: auto;
+}
+
+.header__logo img {
+  height: 30px;
+  width: auto;
+  display: block;
+}
+
+
+.header__actions {
+    display: flex;
+    gap: 40px;
+    color: aliceblue;
+    font-size: 0.8rem; 
+    letter-spacing: 2px;
+}
+
+
+.tag-panier {
+    color:aliceblue;
+    padding: 8px 15px;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.panier-parent{
+    display:flex;
+    flex-direction: row;
+}
+
+.panier-liste{
+flex: 2;
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+.panier-recap{
+  flex: 1 ;
+}
+
+.article{
+    width: 100%;
+    max-width: 42rem;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+/* From https://css.glass */
+background: rgba(0, 0, 0, 0.26);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(0px);
+-webkit-backdrop-filter: blur(0px);
+border: 1px solid rgba(0, 0, 0, 0.02);
+}
+
+.article-img{
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.article-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.article-infos{
+  flex: 1;
+  display: flex;
+    flex-direction: column;
+    gap : 12px;
+}
+
+.article-price{
+    font-weight: bold;
+  
+}
+
+.article-amount{
+    flex-shrink: 0;
+    margin-right:auto;
+    margin-top: 0.25rem;
+    align-self: flex-start;
+    display:flex;
+    flex-direction: column;
+}
+
+.amount-square{
+    width:7rem;
+    height:2.5rem;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background: #333333;
+    border-radius: 10px;
+}
+
+.amount-less{
+    border:none;
+    background:none;
+    color:aliceblue;
+    font-size: 20px;
+}
+
+.amount-more{
+    border:none;
+    background:none;
+    color:aliceblue;
+    font-size: 20px;
+}
+
+.amount-number{
+    font-size: 18px;
+}
+
+.trash-icon{
+    width: auto;
+    display: flex;
+  gap: 2rem;
+  font-size: 2rem;
+  margin-right: 1rem;
+  border:none;
+  background:none;
+  color :aliceblue;
+  flex-shrink: 0;
+}
+
+
+.panier-recap{
+   flex: 1;
+    height:auto;
+    background:none;
+    display:flex;
+    flex-direction:column;
+}
+
+.recap-title{
+font-size: 32px;
+margin-bottom:2rem;
+}
+
+.recap-price{
+font-size: 20px;
+margin-bottom:2rem;
+}
+
+.shipping-price{
+margin-bottom:1rem;
+}
+
+.pay-button{
+    height:3.5rem;
+    width:100%;
+    max-width:22rem;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border:none;
+    border-radius: 12px;
+    background: #e0650f;
+    color:aliceblue;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom:2rem;
+}
+
+.pay-title{
+    width:100%;
+    max-width:22rem;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom:1rem;
+}
+
+.pay-logos{
+    width:100%;
+    max-width:22rem;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 6px;
+}
+
+.pay-logos img{
+    height: 26px;
+}
+
+.pay-or{
+    width:100%;
+    max-width:22rem;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+.paypal-button{
+    height:3rem;
+    width:100%;
+    max-width:22rem;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border:none;
+    border-radius: 12px;
+    background: #ffc439;
+    color: #003087;
+    font-size: 18px;
+    margin-bottom:1rem;
+}
+
+.black-button{
+    height:3rem;
+    width:100%;
+    max-width:22rem;
+    border:1px solid aliceblue;
+    border-radius: 12px;
+    background: black;
+    margin-bottom:1rem;
+}
+
+.paypal-button img, .black-button img{
+    height: 22px;
+}
+.menu_bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 25%;
+    gap: 1.5rem;
+    padding: 10px 24px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+
+}
+.btn_menu{
+    color: var(--white);
+    text-decoration: none;
+    font-size: 12px; 
+    
+}
+
+.logo {
+    width: 12rem;
+    margin-top: 12px;
+   
+}
+
+.btn_header{
+    height: 40%;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color   : var(--white);
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+}
+.icon_header{
+    font-size: 22px;
+    color: var(--white);
+}
+.header-container{
+    height: 100%;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+.footer{
+    width: 90%;
+    height: 17rem;
+    margin-top: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.footer-container{
+    height: 100%;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.footer-top{
+    width: 80%;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+   
+
+}
+
+.footer-bottom{
+    width: 80%;
+    height: 4rem;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.btn_footer{
+    height: 60%;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color   : var(--white);
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+}
+.logo_footer{
+    width: 12rem;
+
+}
+
+.footer-bottom-left{
+    width: 22rem;
+    height: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
     background: rgba(255, 255, 255, 0.04);
     border-radius: 16px;
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
@@ -59,6 +489,46 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.02);
 
 }
+
+.icon-dl{
+    height: 2rem;
+}
+.footer-bottom-right{
+    width: 22rem;
+    height: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+
+}
+.mode-paiement{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+
+}
+
+.icone-paiement{
+    height: 2rem;
+}
+
+.rights{
+
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    text-align: right;
+}
+
 
 .headerlogo {
     margin-right: auto;
@@ -125,7 +595,7 @@ body {
 
 
 
-.article {
+.carte-article {
     width: 21rem;
     background: rgba(255, 255, 255, 0.116);
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.356);
