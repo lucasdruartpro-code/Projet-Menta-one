@@ -1,7 +1,5 @@
-body {
+ body {
     min-height: 100vh;
-    /* background: radial-gradient(ellipse at top left, #6467e6 4%, black 45%, transparent),
-        radial-gradient(ellipse at bottom right, #9f0c0c 49%, black, transparent); */
     background: black;
      margin: 0;
     padding: 0;
