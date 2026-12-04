@@ -833,7 +833,7 @@ margin-bottom:1rem;
 .square-mid {
 
 
-    width: 720px;
+    width: 100vh;
     height: 60rem;
     flex-shrink: 0;
     display: flex;
@@ -851,8 +851,8 @@ margin-bottom:1rem;
     font-size: 25px;
     margin-top: 5rem;
     position: absolute;
-    left: 76px;
-    top: 152px;
+    left: calc(50vh - 17.75rem);
+    top: 9.5rem;
 }
 
 .Square-AM {
@@ -880,8 +880,8 @@ margin-bottom:1rem;
     color: #ffffff;
     font-size: 25px;
     position: absolute;
-    left: 76px;
-    top: 368px;
+    left: calc(50vh - 17.75rem);
+    top: 23rem;
 
 
 }
@@ -972,8 +972,8 @@ margin-bottom:1rem;
     font-size: 25px;
     margin-top: 5rem;
     position: absolute;
-    top: 46px;
-    left: 76px;
+    top: 2.9rem;
+    left: calc(50vh - 17.75rem);
 
 }
 
@@ -1002,8 +1002,8 @@ margin-bottom:1rem;
     color: #ffffff;
     font-size: 25px;
     position: absolute;
-    left: 76px;
-    top: 272px;
+    left: calc(50vh - 17.75rem);
+    top: 17rem;
 
 
 }
@@ -1032,8 +1032,8 @@ margin-bottom:1rem;
     font-size: 25px;
     margin-top: 2rem;
     position: absolute;
-    top: 352px;
-    left: 76px;
+    top: 22rem;
+    left: calc(50vh - 17.75rem);
 
 
 
@@ -1114,10 +1114,6 @@ margin-bottom:1rem;
 
 @media screen and (max-width: 1019px) {
 
-    .square-mid {
-        width: 400px;
-    }
-
     .SCATC {
 
         font-size: 23px;
@@ -1149,14 +1145,14 @@ margin-bottom:1rem;
     .mail {
 
         font-size: 19px;
-        left: 20px;
-        top: 196px;
+        left: calc(50vh - 11.25rem);
+        top: 13rem;
 
     }
 
     .mdp {
-        left: 20px;
-        top: 364px;
+        left: calc(50vh - 11.25rem);
+        top: 23.5rem;
         font-size: 19px;
     }
 
@@ -1214,14 +1210,14 @@ margin-bottom:1rem;
     .mail2 {
 
         font-size: 19px;
-        left: 20px;
-        top: 84px;
+        left: calc(50vh - 11.25rem);
+        top: 6rem;
 
     }
 
     .mdp2 {
-        left: 20px;
-        top: 300px;
+        left: calc(50vh - 11.25rem);
+        top: 19.5rem;
         font-size: 19px;
     }
 
@@ -1253,8 +1249,8 @@ margin-bottom:1rem;
     .Confirmer-le-mdp-txt {
 
         font-size: 19px;
-        left: 20px;
-        top: 356px;
+        left: calc(50vh - 11.25rem);
+        top: 23rem;
     }
 
     .pol-de-conf {
