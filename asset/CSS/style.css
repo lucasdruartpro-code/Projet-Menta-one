@@ -53,6 +53,8 @@
 body {
     min-height: 100vh;
     background: black;
+    font-family: 'Arial', sans-serif;
+    color: aliceblue;
 }
 
 .background-circle {
@@ -76,6 +78,13 @@ body {
     right: 0;
     background: #193170;
     transform: translate(30%, 30%);
+}
+
+.square1 {
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
 }
 
 .header-bg{
@@ -102,6 +111,244 @@ body {
     backdrop-filter: blur(0px);
     -webkit-backdrop-filter: blur(0px);
     border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.header__logo {
+  margin-right: auto;
+}
+
+.header__logo img {
+  height: 30px;
+  width: auto;
+  display: block;
+}
+
+
+.header__actions {
+    display: flex;
+    gap: 40px;
+    color: aliceblue;
+    font-size: 0.8rem; 
+    letter-spacing: 2px;
+}
+
+
+.tag-panier {
+    color:aliceblue;
+    padding: 8px 15px;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.panier-parent{
+    display:flex;
+    flex-direction: row;
+}
+
+.panier-liste{
+flex: 2;
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+.panier-recap{
+  flex: 1 ;
+}
+
+.article{
+    width: 100%;
+    max-width: 42rem;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+/* From https://css.glass */
+background: rgba(0, 0, 0, 0.26);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(0px);
+-webkit-backdrop-filter: blur(0px);
+border: 1px solid rgba(0, 0, 0, 0.02);
+}
+
+.article-img{
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.article-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.article-infos{
+  flex: 1;
+  display: flex;
+    flex-direction: column;
+    gap : 12px;
+}
+
+.article-price{
+    font-weight: bold;
+  
+}
+
+.article-amount{
+    flex-shrink: 0;
+    margin-right:auto;
+    margin-top: 0.25rem;
+    align-self: flex-start;
+    display:flex;
+    flex-direction: column;
+}
+
+.amount-square{
+    width:7rem;
+    height:2.5rem;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background: #333333;
+    border-radius: 10px;
+}
+
+.amount-less{
+    border:none;
+    background:none;
+    color:aliceblue;
+    font-size: 20px;
+}
+
+.amount-more{
+    border:none;
+    background:none;
+    color:aliceblue;
+    font-size: 20px;
+}
+
+.amount-number{
+    font-size: 18px;
+}
+
+.trash-icon{
+    width: auto;
+    display: flex;
+  gap: 2rem;
+  font-size: 2rem;
+  margin-right: 1rem;
+  border:none;
+  background:none;
+  color :aliceblue;
+  flex-shrink: 0;
+}
+
+
+.panier-recap{
+   flex: 1;
+    height:auto;
+    background:none;
+    display:flex;
+    flex-direction:column;
+}
+
+.recap-title{
+font-size: 32px;
+margin-bottom:2rem;
+}
+
+.recap-price{
+font-size: 20px;
+margin-bottom:2rem;
+}
+
+.shipping-price{
+margin-bottom:1rem;
+}
+
+.pay-button{
+    height:3.5rem;
+    width:100%;
+    max-width:22rem;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border:none;
+    border-radius: 12px;
+    background: #e0650f;
+    color:aliceblue;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom:2rem;
+}
+
+.pay-title{
+    width:100%;
+    max-width:22rem;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom:1rem;
+}
+
+.pay-logos{
+    width:100%;
+    max-width:22rem;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 6px;
+}
+
+.pay-logos img{
+    height: 26px;
+}
+
+.pay-or{
+    width:100%;
+    max-width:22rem;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+.paypal-button{
+    height:3rem;
+    width:100%;
+    max-width:22rem;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border:none;
+    border-radius: 12px;
+    background: #ffc439;
+    color: #003087;
+    font-size: 18px;
+    margin-bottom:1rem;
+}
+
+.black-button{
+    height:3rem;
+    width:100%;
+    max-width:22rem;
+    border:1px solid aliceblue;
+    border-radius: 12px;
+    background: black;
+    margin-bottom:1rem;
+}
+
+.paypal-button img, .black-button img{
+    height: 22px;
 }
 .menu_bar{
     display: flex;
