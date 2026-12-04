@@ -528,3 +528,132 @@ margin-bottom:1rem;
     font-weight: 600;
     text-align: right;
 }
+
+
+.headerlogo {
+    margin-right: auto;
+}
+
+.headerlogo img {
+    height: 30px;
+    width: auto;
+    display: block;
+}
+
+.article-title {
+    font-size: 5rem;
+    color: #ffffff;
+    text-align: center;
+}
+
+.square-filtre {
+    width: calc(95% - 4rem);
+    align-self: center;
+    margin: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1rem;
+
+}
+
+.marque {
+    flex: 1 1 10rem;            
+    max-width: 23rem;           
+    height: 7rem;
+    background: rgba(255, 255, 255, 0.041);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.356);
+    border-radius: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.marque-logo {
+    width: 60%;
+    max-width: 9rem;
+    max-height: 60%;
+    object-fit: contain;
+}
+
+
+.square-article {
+    max-width: calc(95% - 4rem);
+    background: rgba(255, 255, 255, 0.041);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.356);
+    justify-content: space-around;
+    align-self: center;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2rem;
+    gap: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    border-radius: 16px;
+}
+
+
+
+.carte-article {
+    width: 21rem;
+    background: rgba(255, 255, 255, 0.116);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.356);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    border-radius: 6vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.article-image {
+    width: 17rem;
+    height: 25rem;
+    border-radius: 1rem;
+}
+
+.article-name {
+    width: 17rem;
+    height: 4rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.name {
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+.article-type {
+    width: 17rem;
+    height: 3rem;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.type {
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.prix {
+    width: 17rem;
+    height: 3rem;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.number {
+    color: #ffffff;
+    font-size: 1.3rem;
+
+}
