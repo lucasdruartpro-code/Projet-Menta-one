@@ -1,0 +1,568 @@
+{
+  "source": "footkorner.com",
+  "recupere_le": "2026-12-02",
+  "marques": [
+    {
+      "id": "nike",
+      "nom": "Nike",
+      "logo": "asset/img/marques/nike/logo-nike.png"
+    },
+    {
+      "id": "adidas",
+      "nom": "Adidas",
+      "logo": "asset/img/marques/adidas/logo-adidas.png"
+    },
+    {
+      "id": "under-armour",
+      "nom": "Under Armour",
+      "logo": "asset/img/marques/under-armour/logo-under-armour.png"
+    },
+    {
+      "id": "new-balance",
+      "nom": "New Balance",
+      "logo": "asset/img/marques/new-balance/logo-new-balance.png"
+    },
+    {
+      "id": "asics",
+      "nom": "Asics",
+      "logo": "asset/img/marques/asics/logo-asics.png"
+    }
+  ],
+  "articles": [
+    {
+      "id": "nike-12",
+      "nom": "Maillot FC Barcelone Extérieur 2026/2027 - Noir",
+      "modele": "Maillot FC Barcelone Extérieur 2026/2027",
+      "marque": "Nike",
+      "marque_id": "nike",
+      "categorie": "Maillots",
+      "prix": 76.93,
+      "prix_barre": 109.9,
+      "devise": "EUR",
+      "couleur": "Noir",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL"
+      ],
+      "tailles_disponibles": [
+        "L",
+        "XXL"
+      ],
+      "description": "Le maillot extérieur du FC Barcelone 2026/27 rend hommage au lien entre Kobe Bryant et le club catalan. Son coloris violet associé à des détails noirs et dorés lui donne une allure élégante et originale. Sa matière légère aide à évacuer la transpiration pour rester au sec et à l’aise. Inspiré du modèle porté par les joueurs, il convient aussi bien au sport qu’au quotidien.",
+      "image": "asset/img/marques/nike/nike-12-maillot-fc-barcelone-exterieur-2026-2027-noir.png",
+      "source": "https://www.footkorner.com/products/maillot-fc-barcelone-ext-rieur-2026-2027-noir-ii1912-505"
+    },
+    {
+      "id": "nike-13",
+      "nom": "T-Shirt Nike Stride - Noir",
+      "modele": "T-Shirt Nike Stride",
+      "marque": "Nike",
+      "marque_id": "nike",
+      "categorie": "T-shirts et polos",
+      "prix": 33.53,
+      "prix_barre": 47.9,
+      "devise": "EUR",
+      "couleur": "Noir",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL"
+      ],
+      "tailles_disponibles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "T-sihrt Nike Stride - Noir Pensé pour le running, le t-shirt Nike Stride associe légèreté et respirabilité pour accompagner chaque foulée. Sa technologie Dri-FIT ADV aide à évacuer la transpiration pour rester au sec et à l’aise pendant l’effort. Ses manches raglan favorisent la liberté de mouvement et limitent les frottements, tandis que sa coupe longue offre une bonne couvrance.",
+      "image": "asset/img/marques/nike/nike-13-t-shirt-stride-noir.webp",
+      "source": "https://www.footkorner.com/products/t-shirt-nike-stride-noir-hv5203-010"
+    },
+    {
+      "id": "nike-14",
+      "nom": "Short Nike Strike France Coupe du Monde 2026 - Bleu",
+      "modele": "Short Nike Strike France Coupe du Monde 2026",
+      "marque": "Nike",
+      "marque_id": "nike",
+      "categorie": "Shorts",
+      "prix": 33.53,
+      "prix_barre": 47.9,
+      "devise": "EUR",
+      "couleur": "Bleu",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Le short Nike FFF Strike est un modèle d’entraînement homme inspiré de l’univers de l’Équipe de France. Grâce à sa technologie Dri-FIT, il aide à rester au sec et concentré pendant l’effort. Sa coupe standard, ses empiècements en mesh et ses poches zippées en font un short à la fois technique, léger et pratique. Détails : Short léger et confortable pour l’entraînement. Tissu qui aide à rester au sec pendant l’effort.",
+      "image": "asset/img/marques/nike/nike-14-short-strike-france-coupe-du-monde-2026-bleu.webp",
+      "source": "https://www.footkorner.com/products/short-nike-strike-france-coupe-du-monde-2026-bleu-ib4609-480"
+    },
+    {
+      "id": "adidas-05",
+      "nom": "T-Shirt Adidas Essentials Small Logo - Bleu",
+      "modele": "T-Shirt Adidas Essentials Small Logo",
+      "marque": "Adidas",
+      "marque_id": "adidas",
+      "categorie": "T-shirts et polos",
+      "prix": 14.94,
+      "prix_barre": 24.9,
+      "devise": "EUR",
+      "couleur": "Bleu",
+      "tailles": [
+        "XS",
+        "M",
+        "XL"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "M",
+        "XL"
+      ],
+      "description": "Simple et facile à porter, ce t-shirt adidas Essentials accompagne vos tenues du quotidien. Son tissu 100 % coton est agréable sur la peau. Sa coupe classique et son col rond en font un basique facile à associer. Le petit logo adidas brodé ajoute une touche sportive discrète.",
+      "image": "asset/img/marques/adidas/adidas-05-t-shirt-essentials-small-logo-bleu.webp",
+      "source": "https://www.footkorner.com/products/t-shirt-adidas-essentials-small-bleu-jf1101"
+    },
+    {
+      "id": "adidas-06",
+      "nom": "Veste à Capuche Adidas Essentials Linear Femme - Rose",
+      "modele": "Veste à Capuche Adidas Essentials Linear Femme",
+      "marque": "Adidas",
+      "marque_id": "adidas",
+      "categorie": "Sweats et vestes",
+      "prix": 32.94,
+      "prix_barre": 54.9,
+      "devise": "EUR",
+      "couleur": "Rose",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "description": "Ce sweat adidas rose apporte confort et style sportif au quotidien. Son tissu doux, sa capuche réglable et sa fermeture zippée en font une pièce facile à porter. Les poches avant accueillent les petits essentiels, tandis que le logo adidas signe le look. Il se porte aussi bien pour les sorties que pour les moments de détente.",
+      "image": "asset/img/marques/adidas/adidas-06-veste-a-capuche-essentials-linear-femme-rose.webp",
+      "source": "https://www.footkorner.com/products/veste-adidas-essentials-linear-femme-rose-jc8277"
+    },
+    {
+      "id": "adidas-12",
+      "nom": "Pantalon de présentation Real Madrid Tiro 2026/2027 - Blanc",
+      "modele": "Pantalon de présentation Real Madrid Tiro 2026/2027",
+      "marque": "Adidas",
+      "marque_id": "adidas",
+      "categorie": "Pantalons",
+      "prix": 48.93,
+      "prix_barre": 69.9,
+      "devise": "EUR",
+      "couleur": "Blanc",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Affichez votre soutien au Real Madrid avec ce pantalon d’entraînement adidas blanc. Issu de la collection Ligue des champions 2026/27, il associe les couleurs du club aux détails adidas. Sa coupe classique et sa taille réglable vous accompagnent à l’entraînement comme au quotidien. Confectionné en polyester recyclé, il est léger et agréable à porter.",
+      "image": "asset/img/marques/adidas/adidas-12-pantalon-de-presentation-real-madrid-tiro-2026-2027-blanc.png",
+      "source": "https://www.footkorner.com/products/pantalon-de-pr-sentation-real-madrid-tiro-2026-2027-blanc-kz3073"
+    },
+    {
+      "id": "adidas-13",
+      "nom": "Maillot Adidas Mercedes AMG Petronas Formula 1 Team Mechanics - Noir/Bleu",
+      "modele": "Maillot Adidas Mercedes AMG Petronas Formula 1 Team Mechanics",
+      "marque": "Adidas",
+      "marque_id": "adidas",
+      "categorie": "Maillots",
+      "prix": 55.93,
+      "prix_barre": 79.9,
+      "devise": "EUR",
+      "couleur": "Noir/Bleu",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": "Le maillot adidas Mercedes-AMG Petronas Formula 1 Team Mechanics reprend l’esthétique portée par l’équipe technique avec une coupe slim et une construction pensée pour rester confortable au quotidien. La technologie CLIMACOOL aide à évacuer l’humidité pour garder une sensation de fraîcheur.",
+      "image": "asset/img/marques/adidas/adidas-13-maillot-mercedes-amg-petronas-formula-1-team-mechanics-noir-bleu.png",
+      "source": "https://www.footkorner.com/products/maillot-adidas-amg-petronas-formula-1-team-mechanics-noir-bleu-ke7256"
+    },
+    {
+      "id": "adidas-14",
+      "nom": "Short d'entraînement Juventus 2026/2027 - Noir",
+      "modele": "Short d'entraînement Juventus 2026/2027",
+      "marque": "Adidas",
+      "marque_id": "adidas",
+      "categorie": "Shorts",
+      "prix": 31.43,
+      "prix_barre": 44.9,
+      "devise": "EUR",
+      "couleur": "Noir",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": "Le short d’entraînement adidas Juventus 26/27 accompagne les joueurs pendant leurs séances de football et leurs activités sportives. Sa matière légère évacue rapidement la transpiration pour aider à rester au frais et au sec. Sa taille réglable offre un maintien confortable, tandis que les détails de la Juventus apportent une finition officielle et élégante.",
+      "image": "asset/img/marques/adidas/adidas-14-short-d-entrainement-juventus-2026-2027-noir.webp",
+      "source": "https://www.footkorner.com/products/short-dentra-nement-juventus-2026-2027-noir-kh1229"
+    },
+    {
+      "id": "under-armour-05",
+      "nom": "Veste Under Armour Velociti CW Storm - Noir",
+      "modele": "Veste Under Armour Velociti CW Storm",
+      "marque": "Under Armour",
+      "marque_id": "under-armour",
+      "categorie": "Sweats et vestes",
+      "prix": 97.93,
+      "prix_barre": 139.9,
+      "devise": "EUR",
+      "couleur": "Noir",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "S",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "La veste Under Armour Velociti CW Storm est conçue pour accompagner les sorties running par temps froid. Sa technologie UA Storm aide à repousser l’eau tout en conservant une bonne respirabilité, tandis que sa doublure intérieure en polaire brossée apporte davantage de chaleur.",
+      "image": "asset/img/marques/under-armour/under-armour-05-veste-velociti-cw-storm-noir.png",
+      "source": "https://www.footkorner.com/products/veste-under-armour-velociti-cw-storm-noir-6013901-008"
+    },
+    {
+      "id": "under-armour-13",
+      "nom": "Jogging Under Armour Rival Lightweight Graphic - Noir",
+      "modele": "Jogging Under Armour Rival Lightweight Graphic",
+      "marque": "Under Armour",
+      "marque_id": "under-armour",
+      "categorie": "Pantalons",
+      "prix": 35.94,
+      "prix_barre": 59.9,
+      "devise": "EUR",
+      "couleur": "Noir",
+      "tailles": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "tailles_disponibles": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": "Ce jogging Under Armour offre un confort agréable pour les entraînements et les moments de détente. Son tissu léger est doux à l’intérieur et aide à sécher rapidement après l’effort. La taille réglable et les bas resserrés assurent une tenue confortable. Son coloris noir et gris s’accorde facilement avec vos tenues sportives.",
+      "image": "asset/img/marques/under-armour/under-armour-13-jogging-rival-lightweight-graphic-noir.png",
+      "source": "https://www.footkorner.com/products/jogging-under-armour-rival-lightweight-graphic-noir-6014688-001"
+    },
+    {
+      "id": "under-armour-14",
+      "nom": "Veste Under Armour Tech Utility - Bleu",
+      "modele": "Veste Under Armour Tech Utility",
+      "marque": "Under Armour",
+      "marque_id": "under-armour",
+      "categorie": "Sweats et vestes",
+      "prix": 59.43,
+      "prix_barre": 84.9,
+      "devise": "EUR",
+      "couleur": "Bleu",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "La veste Under Armour UA Tech™ Utility Woven combine protection, confort et style sportif. Son tissu léger et extensible accompagne naturellement tous les mouvements, tandis que sa matière déperlante aide à rester au sec sous une pluie légère. Sa coupe ajustée et son coloris bleu marine en font une veste idéale pour le sport comme pour le quotidien.",
+      "image": "asset/img/marques/under-armour/under-armour-14-veste-tech-utility-bleu.jpg",
+      "source": "https://www.footkorner.com/products/veste-under-armour-tech-utility-bleu-6013804-411"
+    },
+    {
+      "id": "under-armour-15",
+      "nom": "Cagoule CG Storm - Noir",
+      "modele": "Cagoule CG Storm",
+      "marque": "Under Armour",
+      "marque_id": "under-armour",
+      "categorie": "Accessoires",
+      "prix": 20.93,
+      "prix_barre": 29.9,
+      "devise": "EUR",
+      "couleur": "Noir",
+      "tailles": [
+        "TU"
+      ],
+      "tailles_disponibles": [],
+      "description": "La cagoule Under Armour UA Storm ColdGear® protège la tête, le visage et le cou pendant les activités par temps froid. Son intérieur doux conserve agréablement la chaleur, tandis que son extérieur repousse la pluie fine et sèche rapidement. Souple et respirante, elle peut également être portée comme un simple tour de cou selon les besoins.",
+      "image": "asset/img/marques/under-armour/under-armour-15-cagoule-cg-storm-noir.png",
+      "source": "https://www.footkorner.com/products/cagoule-cg-storm-noir-6013120-100"
+    },
+    {
+      "id": "new-balance-12",
+      "nom": "Short New Balance Fast Days 7 - Bleu",
+      "modele": "Short New Balance Fast Days 7",
+      "marque": "New Balance",
+      "marque_id": "new-balance",
+      "categorie": "Shorts",
+      "prix": 19.15,
+      "prix_barre": 31.92,
+      "devise": "EUR",
+      "couleur": "Bleu",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": "Le short New Balance est un indispensable pour un look à la fois sportif et confortable. Léger et agréable à porter, il offre une grande liberté de mouvement au quotidien. Sa taille ajustable assure un bon maintien, tandis que son design simple s’adapte à toutes les situations. Un basique efficace pour allier confort et style.",
+      "image": "asset/img/marques/new-balance/new-balance-12-short-fast-days-7-bleu.png",
+      "source": "https://www.footkorner.com/products/short-new-balance-fast-days-7-bleu-mb61i9x6nny"
+    },
+    {
+      "id": "new-balance-13",
+      "nom": "T-shirt Sport Essentials Cotton - Blanc",
+      "modele": "T-shirt Sport Essentials Cotton",
+      "marque": "New Balance",
+      "marque_id": "new-balance",
+      "categorie": "T-shirts et polos",
+      "prix": 20.1,
+      "prix_barre": 28.71,
+      "devise": "EUR",
+      "couleur": "Blanc",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "S",
+        "M",
+        "XL",
+        "XXL"
+      ],
+      "description": "Le t-shirt New Balance mise sur la simplicité et le confort pour un usage quotidien. Léger et agréable à porter, il accompagne aussi bien les journées actives que les moments de détente. Son design épuré permet de l’associer facilement à toutes les tenues. Un basique indispensable pour un style efficace.",
+      "image": "asset/img/marques/new-balance/new-balance-13-t-shirt-sport-essentials-cotton-blanc.png",
+      "source": "https://www.footkorner.com/products/t-shirt-sport-essentials-cotton-blanc-mt41509wt"
+    },
+    {
+      "id": "new-balance-15",
+      "nom": "Veste zipée New Balance Sport Knit - Gris",
+      "modele": "Veste zipée New Balance Sport Knit",
+      "marque": "New Balance",
+      "marque_id": "new-balance",
+      "categorie": "Sweats et vestes",
+      "prix": 48.93,
+      "prix_barre": 69.9,
+      "devise": "EUR",
+      "couleur": "Gris",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "La veste de training New Balance Sport Knit associe performance et style sportswear pour accompagner vos entraînements comme vos journées actives. Sa matière respirante et sa technologie NB DRY favorisent l'évacuation de la transpiration pour un confort optimal pendant l'effort. Sa coupe classique et ses finitions soignées offrent une silhouette sportive et moderne.",
+      "image": "asset/img/marques/new-balance/new-balance-15-veste-zipee-sport-knit-gris.png",
+      "source": "https://www.footkorner.com/products/veste-zipee-new-balance-sport-knit-gris-mj51804gt"
+    },
+    {
+      "id": "asics-05",
+      "nom": "Veste Asics Fujitrail packable - Gris",
+      "modele": "Veste Asics Fujitrail packable",
+      "marque": "Asics",
+      "marque_id": "asics",
+      "categorie": "Sweats et vestes",
+      "prix": 83.93,
+      "prix_barre": 119.9,
+      "devise": "EUR",
+      "couleur": "Gris",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "La veste ASICS Fujitrail Packable Jacket protège du vent et de la pluie pendant les sorties en pleine nature. Légère et compacte, elle se replie dans sa propre poche arrière pour être facilement transportée. Son dos extensible permet de la porter confortablement au-dessus d’un sac ou d’un gilet de trail.",
+      "image": "asset/img/marques/asics/asics-05-veste-fujitrail-packable-gris.webp",
+      "source": "https://www.footkorner.com/products/veste-asics-fujitrail-packable-gris-2011d524-001"
+    },
+    {
+      "id": "asics-11",
+      "nom": "Sweat Asics Road Winter Seamless Ls - Noir",
+      "modele": "Sweat Asics Road Winter Seamless Ls",
+      "marque": "Asics",
+      "marque_id": "asics",
+      "categorie": "Sweats et vestes",
+      "prix": 59.43,
+      "prix_barre": 84.9,
+      "devise": "EUR",
+      "couleur": "Noir",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": "Le haut ASICS Road Winter Seamless est conçu pour courir confortablement pendant les journées froides. Sa matière thermique douce enrichie en laine aide à conserver la chaleur, tandis que ses zones aérées limitent l’excès de transpiration. Sa conception avec très peu de coutures et ses passe-pouces offrent un confort durable pendant l’effort.",
+      "image": "asset/img/marques/asics/asics-11-sweat-road-winter-seamless-ls-noir.webp",
+      "source": "https://www.footkorner.com/products/sweat-road-winter-seamless-ls-noir-2011d360-001"
+    },
+    {
+      "id": "asics-14",
+      "nom": "Short Asics Katakana - Noir/Blanc",
+      "modele": "Short Asics Katakana",
+      "marque": "Asics",
+      "marque_id": "asics",
+      "categorie": "Shorts",
+      "prix": 17.95,
+      "prix_barre": 39.9,
+      "devise": "EUR",
+      "couleur": "Noir/Blanc",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tailles_disponibles": [
+        "XS",
+        "S",
+        "XL"
+      ],
+      "description": "Short Asics Katakana 5in - Noir/Blanc Conçu avec le logo ASICS sur les côtés et avec des syllabes japonaises, qui signifient ASICS Running, estampillées en dessous, le short 5 pouces KATANA 5IN SHORT est un accessoire indispensable et léger.",
+      "image": "asset/img/marques/asics/asics-14-short-katakana-noir-blanc.jpg",
+      "source": "https://www.footkorner.com/products/short-asics-katakana-noir-blanc-2011a952-002"
+    },
+    {
+      "id": "asics-15",
+      "nom": "Sweat à capuche Asics - Gris",
+      "modele": "Sweat à capuche Asics",
+      "marque": "Asics",
+      "marque_id": "asics",
+      "categorie": "Sweats et vestes",
+      "prix": 29.94,
+      "prix_barre": 49.9,
+      "devise": "EUR",
+      "couleur": "Gris",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "tailles_disponibles": [
+        "L"
+      ],
+      "description": "Ce sweat à capuche Asics est fabriqué en molleton. Il est doté d'une poche kangourou à l'avant et d'un cordon de serrage au niveau de la capuche. De plus, ce sweat à capuche est doté d'un large logo ASICS au niveau de la poitrine.",
+      "image": "asset/img/marques/asics/asics-15-sweat-a-capuche-gris.jpg",
+      "source": "https://www.footkorner.com/products/sweat-a-capuche-asics-gris-2031a984-023"
+    }
+  ]
+}
