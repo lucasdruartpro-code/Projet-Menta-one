@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/style.css" />
+    <script src="JS/panier.js" defer></script>
     <title>Panier</title>
 </head>
 
@@ -57,13 +58,13 @@
         <div class="article-amount">
             <p>Quantité</p>
             <div class="amount-square">
-            <button class="amount-less">-</button>
+            <button class="amount-less" onclick="decrement(this)">-</button>
             <div class="amount-number">1</div> 
-            <button class="amount-more">+</button>
+            <button class="amount-more" onclick="increment(this)">+</button>
             </div>
         </div>
 
-    <button class = "trash-icon">
+    <button class="trash-icon" onclick="supprimer(this)">
         <ion-icon name="trash-outline"></ion-icon> 
     </button>
 
@@ -81,13 +82,13 @@
          <div class="article-amount">
             <p>Quantité</p>
             <div class="amount-square">
-            <button class="amount-less">-</button>
+            <button class="amount-less" onclick="decrement(this)">-</button>
             <div class="amount-number">1</div> 
-            <button class="amount-more">+</button>
+            <button class="amount-more" onclick="increment(this)">+</button>
             </div>
         </div>
 
-    <button class = "trash-icon">
+    <button class="trash-icon" onclick="supprimer(this)">
         <ion-icon name="trash-outline"></ion-icon> 
     </button>
 
@@ -105,12 +106,12 @@
          <div class="article-amount">
             <p>Quantité</p>
             <div class="amount-square">
-            <button class="amount-less">-</button>
+            <button class="amount-less" onclick="decrement(this)">-</button>
             <div class="amount-number">1</div> 
-            <button class="amount-more">+</button>
+            <button class="amount-more" onclick="increment(this)">+</button>
             </div>
         </div>
-    <button class = "trash-icon">
+    <button class="trash-icon" onclick="supprimer(this)">
         <ion-icon name="trash-outline"></ion-icon> 
     </button>
     
