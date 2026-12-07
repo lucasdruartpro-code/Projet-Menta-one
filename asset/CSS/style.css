@@ -136,7 +136,7 @@ body {
 
 .tag-panier {
     color: aliceblue;
-    padding: 8px 15px;
+    padding: 8px 5%;
     font-size: 0.7rem;
     letter-spacing: 3px;
     margin-bottom: 20px;
@@ -146,6 +146,8 @@ body {
 .panier-parent {
     display: flex;
     flex-direction: row;
+    gap: 2rem;
+    padding: 0 5%;
 }
 
 .panier-liste {
@@ -306,7 +308,9 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 6px;
+    margin-bottom: 1rem;
 }
 
 .pay-logos img {
@@ -319,7 +323,14 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
+    justify-content: center;
     gap: 15px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.pay-or p {
+    white-space: nowrap;
 }
 
 .paypal-button {
@@ -351,6 +362,44 @@ body {
 .paypal-button img,
 .black-button img {
     height: 22px;
+}
+
+@media (max-width: 880px) {
+    .panier-parent {
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .article {
+        max-width: 100%;
+    }
+
+    .panier-recap {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .article {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .article-img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .article-infos {
+        min-width: 150px;
+    }
+
+    .recap-title {
+        font-size: 26px;
+    }
 }
 
 .menu_bar {
