@@ -1,3 +1,4 @@
+alert('JS chargé');
 const marques = document.querySelectorAll('.marque');
 const cartes = document.querySelectorAll('.carte-article');
 
