@@ -739,6 +739,26 @@ body {
 
 }
 
+.ajout-panier-button {
+    height: 3rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: none;
+    border-radius: 12px;
+    background: var(--orange);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ajout-panier-button:hover {
+    background: var(--bleu);
+}
+
 @media (max-width: 880px) {
     .square-article {
         max-width: 95%;
