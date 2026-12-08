@@ -435,9 +435,12 @@ body {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    border: none;
+    border: 1px solid rgba(255, 255, 255, 0.25);
     border-radius: 12px;
-    background: #e0650f;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     color: aliceblue;
     font-size: 16px;
     font-weight: bold;
@@ -492,10 +495,10 @@ body {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    border: none;
+    border: 1px solid aliceblue;
     border-radius: 12px;
-    background: #ffc439;
-    color: #003087;
+    background: black;
+    color: aliceblue;
     font-size: 18px;
     margin-bottom: 1rem;
 }
@@ -515,6 +518,9 @@ body {
     height: 22px;
 }
 
+.paypal-button img {
+    filter: brightness(0) invert(1);
+}
 
 
 
@@ -1363,7 +1369,6 @@ body {
 }
 
 .pay-button {
-    background: var(--orange);
     color: var(--white);
     font-family: "Geist Mono", monospace;
     font-size: 0.875rem;
