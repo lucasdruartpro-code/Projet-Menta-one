@@ -1,148 +1,225 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/style.css" />
-    <title>Panier</title>
+    <script src="JS/panier.js" defer></script>
+    <title class="geist">Panier</title>
 </head>
 
 <body>
 
     <div class="background-circle top-left"></div>
     <div class="background-circle bottom-right"></div>
-    
-    <div class="header">
-        <div class="header__logo"><img src="img/logo/logo-menta-one-nav.png" alt="Menta One"></div>
+
+    <header class="header-bg">
+        <nav class="header">
+
+            <a href="../index.html"><img src="img/logo-menta-one.png" alt="Logo" class="logo"></a>
+            <div class="menu_bar">
+                <a href="../index.html" class="btn_menu geist">HOMME</a>
+                <a href="../index.html" class="btn_menu geist">FEMME</a>
+                <a href="../index.html" class="btn_menu geist">ENFANT</a>
+                <a href="../index.html" class="btn_menu geist">NOUVEAUTES</a>
+            </div>
+            <div class="header-container">
+                <a href="../pageconnexion.html" class="btn_header hover-outline"><ion-icon name="person"
+                        class="icon_header"></ion-icon></a>
+                <a href="panier.html" class="btn_header hover-outline"> <ion-icon name="basket" class="icon_header"></ion-icon></a>
+            </div>
+        </nav>
+
+    </header>
+    <div class="background-circle top-left"></div>
+    <div class="background-circle bottom-right"></div>
+
+
+
+
+
+
+
+
+    <div class="tag-panier geist">Mon panier (3 articles)</div>
+
+
+    <div class="panier-parent">
+
+        <div class="panier-liste">
+            <div class="article" data-prix="59.43">
+                <div class="article-img">
+                    <img src="img/marques/under-armour/under-armour-14-veste-tech-utility-bleu.jpg"
+                        alt="Veste Under Armour Tech Utility - Bleu">
+                </div>
+                <div class="article-infos">
+                    <div class="article-title geist">Veste Under Armour Tech Utility - Bleu</div>
+                    <div class="article-size geist">Taille : M</div>
+                    <div class="article-price geist">59,43 €</div>
+                </div>
+                <div class="article-amount">
+                    <p class="geist">Quantité</p>
+                    <div class="amount-square">
+                        <button class="amount-less geist" onclick="decrement(this)">-</button>
+                        <div class="amount-number geist">1</div>
+                        <button class="amount-more geist" onclick="increment(this)">+</button>
+                    </div>
+                </div>
+
+                <button class="trash-icon hover-outline" onclick="supprimer(this)">
+                    <ion-icon name="trash-outline"></ion-icon>
+                </button>
+
+            </div>
+
+            <div class="article" data-prix="76.93">
+                <div class="article-img">
+                    <img src="img/marques/nike/nike-12-maillot-fc-barcelone-exterieur-2026-2027-noir.png"
+                        alt="Maillot FC Barcelone Extérieur 2026/2027 - Noir">
+                </div>
+                <div class="article-infos">
+                    <div class="article-title geist">Maillot FC Barcelone Extérieur 2026/2027 - Noir</div>
+                    <div class="article-size geist">Taille : L</div>
+                    <div class="article-price geist">76,93 €</div>
+                </div>
+                <div class="article-amount">
+                    <p class="geist">Quantité</p>
+                    <div class="amount-square">
+                        <button class="amount-less geist" onclick="decrement(this)">-</button>
+                        <div class="amount-number geist">1</div>
+                        <button class="amount-more geist" onclick="increment(this)">+</button>
+                    </div>
+                </div>
+
+                <button class="trash-icon hover-outline" onclick="supprimer(this)">
+                    <ion-icon name="trash-outline"></ion-icon>
+                </button>
+
+            </div>
+
+            <div class="article" data-prix="48.93">
+                <div class="article-img">
+                    <img src="img/marques/new-balance/new-balance-15-veste-zipee-sport-knit-gris.png"
+                        alt="Veste zipée New Balance Sport Knit - Gris">
+                </div>
+                <div class="article-infos">
+                    <div class="article-title geist">Veste zipée New Balance Sport Knit - Gris</div>
+                    <div class="article-size geist">Taille : M</div>
+                    <div class="article-price geist">48,93 €</div>
+                </div>
+                <div class="article-amount">
+                    <p class="geist">Quantité</p>
+                    <div class="amount-square">
+                        <button class="amount-less geist" onclick="decrement(this)">-</button>
+                        <div class="amount-number geist">1</div>
+                        <button class="amount-more geist" onclick="increment(this)">+</button>
+                    </div>
+                </div>
+                <button class="trash-icon hover-outline" onclick="supprimer(this)">
+                    <ion-icon name="trash-outline"></ion-icon>
+                </button>
+
+            </div>
+
+
+        </div>
+        <div class="panier-recap">
+            <div class="recap-title geist">Récapitulatif</div>
+            <div class="shipping-price geist">Frais de livraison : 5,99 €</div>
+            <div class="recap-price geist">Prix Total : 191,28 €</div>
+
+            <button class="pay-button hover-outline">
+                <ion-icon name="lock-closed-outline"></ion-icon>
+                Passer au paiement <span class="pay-count geist">(3 articles)</span>
+            </button>
+
+            <div class="pay-title geist">Modes de paiement acceptés</div>
+
+            <div class="pay-logos">
+                <img src="img/paiement/visa.svg" alt="Visa">
+                <img src="img/paiement/mastercard.svg" alt="Mastercard">
+                <img src="img/paiement/amex.svg" alt="American Express">
+                <img src="img/paiement/cb.svg" alt="Carte Bancaire">
+                <img src="img/paiement/paypal.svg" alt="PayPal">
+                <img src="img/paiement/scalapay.svg" alt="Scalapay">
+                <img src="img/paiement/klarna.svg" alt="Klarna">
+            </div>
+
+            <div class="pay-or">
+                <p class="geist">--------------------------------ou------------------------------</p>
+            </div>
+
+            <button class="paypal-button hover-outline">
+                <img src="img/paiement/bouton-paypal.svg" alt="PayPal">
+            </button>
+
+            <button class="black-button hover-outline">
+                <img src="img/paiement/bouton-apple-pay.svg" alt="Apple Pay">
+            </button>
+
+            <button class="black-button hover-outline">
+                <img src="img/paiement/bouton-google-pay.svg" alt="Google Pay">
+            </button>
+        </div>
+
     </div>
-   
 
 
- <div class="tag-panier">Mon panier (3 articles)</div>
+    </div>
 
 
-<div class="panier-parent">
 
-<div class="panier-liste">
-    <div class="article">
-        <div class="article-img">
-            <img src="img/marques/under-armour/under-armour-14-veste-tech-utility-bleu.jpg" alt="Veste Under Armour Tech Utility - Bleu">
-        </div>
-        <div class="article-infos">
-        <div class="article-title">Veste Under Armour Tech Utility - Bleu</div>
-        <div class="article-size">Taille : M</div>
-        <div class="article-price">59,99 €</div>
-        </div>
-        <div class="article-amount">
-            <p>Quantité</p>
-            <div class="amount-square">
-            <button class="amount-less">-</button>
-            <div class="amount-number">1</div> 
-            <button class="amount-more">+</button>
+
+
+
+    <footer class="footer">
+        <div class="footer-top">
+            <a href="../index.html"><img src="img/logo-menta-one.png" alt="Logo" class="logo_footer"></a>
+            <div class="menu_bar">
+                <a href="../index.html" class="btn_menu geist">HOMME</a>
+                <a href="../index.html" class="btn_menu geist">FEMME</a>
+                <a href="../index.html" class="btn_menu geist">ENFANT</a>
+                <a href="../index.html" class="btn_menu geist">NOUVEAUTES</a>
+            </div>
+            <div class="footer-container">
+                <a href="../pageconnexion.html" class="btn_footer hover-outline"><ion-icon name="person"
+                        class="icon_header"></ion-icon></a>
+                <a href="panier.html" class="btn_footer hover-outline"> <ion-icon name="basket" class="icon_header"></ion-icon></a>
             </div>
         </div>
 
-    <button class = "trash-icon">
-        <ion-icon name="trash-outline"></ion-icon> 
-    </button>
 
-</div>
+        <div class="footer-bottom">
 
-    <div class="article">
-        <div class="article-img">
-            <img src="img/marques/nike/nike-12-maillot-fc-barcelone-exterieur-2026-2027-noir.png" alt="Maillot FC Barcelone Extérieur 2026/2027 - Noir">
-        </div>
-        <div class="article-infos">
-        <div class="article-title">Maillot FC Barcelone Extérieur 2026/2027 - Noir</div>
-        <div class="article-size">Taille : L</div>
-        <div class="article-price">76,93 €</div>
-        </div>
-         <div class="article-amount">
-            <p>Quantité</p>
-            <div class="amount-square">
-            <button class="amount-less">-</button>
-            <div class="amount-number">1</div> 
-            <button class="amount-more">+</button>
+
+            <div class="footer-bottom-left">
+                <p class="geist">Télécharger l'application</p>
+                <div>
+                    <img src="img/app-store.png" alt="installer via app store" class="icon-dl">
+                    <img src="img/google play.png" alt="installer via google play " class="icon-dl">
+                </div>
             </div>
-        </div>
-
-    <button class = "trash-icon">
-        <ion-icon name="trash-outline"></ion-icon> 
-    </button>
-
-</div>
-
-    <div class="article">
-        <div class="article-img">
-            <img src="img/marques/new-balance/new-balance-15-veste-zipee-sport-knit-gris.png" alt="Veste zipée New Balance Sport Knit - Gris">
-        </div>
-        <div class="article-infos">
-        <div class="article-title">Veste zipée New Balance Sport Knit - Gris</div>
-        <div class="article-size">Taille : M</div>
-        <div class="article-price">48,93 €</div>
-        </div>
-         <div class="article-amount">
-            <p>Quantité</p>
-            <div class="amount-square">
-            <button class="amount-less">-</button>
-            <div class="amount-number">1</div> 
-            <button class="amount-more">+</button>
+            <div class="footer-bottom-right">
+                <p class="geist">Modes de paiement</p>
+                <div class="mode-paiement">
+                    <img src="img/visa.svg" alt="visa" class="icone-paiement">
+                    <img src="img/amex.svg" alt="amex" class="icone-paiement">
+                    <img src="img/mastercard.svg" alt="mastercard" class="icone-paiement">
+                    <img src="img/apple-pay.svg" alt="apple pay" class="icone-paiement">
+                    <img src="img/paypal.svg" alt="paypal" class="icone-paiement">
+                </div>
             </div>
+
         </div>
-    <button class = "trash-icon">
-        <ion-icon name="trash-outline"></ion-icon> 
-    </button>
-    
-</div>
+        <p class="geist rights"> 2026-2027 Menta One. All rights reserved.</p>
 
 
-</div>
-<div class="panier-recap">
-    <div class="recap-title">Récapitulatif</div>
-     <div class="shipping-price">Frais de livraison : 5,99 €</div>
-     <div class="recap-price">Prix Total : 191,28 €</div>
+    </footer>
 
-     <button class="pay-button">
-        <ion-icon name="lock-closed-outline"></ion-icon>
-        Passer au paiement <span class="pay-count">(3 articles)</span>
-     </button>
-
-     <div class="pay-title">Modes de paiement acceptés</div>
-
-     <div class="pay-logos">
-        <img src="img/paiement/visa.svg" alt="Visa">
-        <img src="img/paiement/mastercard.svg" alt="Mastercard">
-        <img src="img/paiement/amex.svg" alt="American Express">
-        <img src="img/paiement/cb.svg" alt="Carte Bancaire">
-        <img src="img/paiement/paypal.svg" alt="PayPal">
-        <img src="img/paiement/scalapay.svg" alt="Scalapay">
-        <img src="img/paiement/klarna.svg" alt="Klarna">
-     </div>
-
-     <div class="pay-or">
-        <p>--------------------------------ou------------------------------</p>
-     </div>
-
-     <button class="paypal-button">
-        <img src="img/paiement/bouton-paypal.svg" alt="PayPal">
-     </button>
-
-     <button class="black-button">
-        <img src="img/paiement/bouton-apple-pay.svg" alt="Apple Pay">
-     </button>
-
-     <button class="black-button">
-        <img src="img/paiement/bouton-google-pay.svg" alt="Google Pay">
-     </button>
-</div>
-
-</div>
-
-
-</div>
-
-<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
 
 </body>
+
 </html>
