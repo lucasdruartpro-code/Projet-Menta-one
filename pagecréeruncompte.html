@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title class="geist">Document</title>
     <link rel="stylesheet" href="asset/CSS/style.css">
     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
 </head>
@@ -21,9 +21,9 @@
                 <a href="index.html" class="btn_menu geist">NOUVEAUTES</a>
             </div>
             <div class="header-container">
-                <a href="pageconnexion.html" class="btn_header"><ion-icon name="person"
+                <a href="pageconnexion.html" class="btn_header hover-outline"><ion-icon name="person"
                         class="icon_header"></ion-icon></a>
-                <a href="asset/panier.html" class="btn_header"> <ion-icon name="basket"
+                <a href="asset/panier.html" class="btn_header hover-outline"> <ion-icon name="basket"
                         class="icon_header"></ion-icon></a>
             </div>
         </nav>
@@ -33,24 +33,27 @@
     <div class="background-circle bottom-right"></div>
     <div class="background-transparent">
         <div class="square-mid">
-            <h1 class=" CTC "> Créer ton compte </h1>
-            <div class="mail2"> Adresse e-mail </div>
-            <textarea class="Square-AM2"> </textarea>
-            <p class="mdp2"> Mot de passe </p>
-            <textarea class="Square-mdp2"> </textarea>
-            <p class="Confirmer-le-mdp-txt"> Confirmer le mot de passe </p>
-            <textarea class="Confirmer-le-mdp"></textarea>
-            <button type="button" onclick="window.location.href = 'pageconnexion.html';" class="square-co2">
-                <p class="creer-un-compte"> Créer le compte </p>
+            <h1 class="SCATC geist">Créer ton compte</h1>
+
+            <label class="mail geist" for="signup-email">Adresse e-mail</label>
+            <input class="Square-AM" id="signup-email" type="email" autocomplete="email">
+
+            <label class="mdp geist" for="signup-password">Mot de passe</label>
+            <input class="Square-mdp" id="signup-password" type="password" autocomplete="new-password">
+
+            <label class="mdp geist" for="signup-password-confirm">Confirmer le mot de passe</label>
+            <input class="Square-mdp" id="signup-password-confirm" type="password" autocomplete="new-password">
+
+            <button type="button" onclick="window.location.href = 'pageconnexion.html';" class="square-co">
+                <span class="connexion geist">Créer le compte</span>
             </button>
-            <div class="square-transparent-coche">
-                <div class="mini-case-coche"> </div>
-                <p> Décoche cette case si tu ne veux pas recevoir nos e-mails marketing. Tu
-                    peux
-                    te désabonner à tout moment via le lien présent dans nos e-mails.</p>
-            </div>
-            <p class="pol-de-conf"> Nous utiliserons tes informations conformément à notre politique de
-                confidentialité.</p>
+
+            <label class="square-transparent-coche geist">
+                <input class="mini-case-coche" type="checkbox" checked>
+                <span>Décoche cette case si tu ne veux pas recevoir nos e-mails marketing. Tu peux te désabonner à tout moment via le lien présent dans nos e-mails.</span>
+            </label>
+
+            <p class="pol-de-conf geist">Nous utiliserons tes informations conformément à notre politique de confidentialité.</p>
         </div>
     </div>
 
@@ -65,9 +68,9 @@
                 <a href="index.html" class="btn_menu geist">NOUVEAUTES</a>
             </div>
             <div class="footer-container">
-                <a href="pageconnexion.html" class="btn_footer"><ion-icon name="person"
+                <a href="pageconnexion.html" class="btn_footer hover-outline"><ion-icon name="person"
                         class="icon_header"></ion-icon></a>
-                <a href="asset/panier.html" class="btn_footer"> <ion-icon name="basket"
+                <a href="asset/panier.html" class="btn_footer hover-outline"> <ion-icon name="basket"
                         class="icon_header"></ion-icon></a>
             </div>
         </div>
